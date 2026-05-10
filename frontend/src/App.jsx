@@ -31,7 +31,7 @@ function Home() {
 
   useEffect(() => {
     // API calling from backend
-    axios.get('http://localhost:5000/api/products')
+    axios.get('https://codsoft-e-commerce-website.onrender.com/api/products')
       .then(res => setProducts(res.data))
       .catch(err => console.log("Error fetching products:", err));
   }, []);
